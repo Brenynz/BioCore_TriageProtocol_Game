@@ -1,0 +1,12 @@
+# ninja log v5
+594	2406	8085586854650536	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	8529a959291b3ad7
+2409	4098	8085586870313321	C:/Users/brens/OneDrive/Documentos/GitHub/BioCore_TriageProtocol_Game/BioCoreGame/Library/Bee/Android/Prj/Mono2x/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/4j386130/obj/armeabi-v7a/libswappywrapper.so	ac5001388c38657e
+10	18650	8085587014269070	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	c66370053b4b60f7
+521	18681	8085587014096011	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	41a4e0ef7d4e65cf
+236	18687	8085587014096011	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	f9f819d0d3953a89
+100	18720	8085587015302607	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	35a48809e449813a
+456	18723	8085587014146993	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	5f744251bd8c5353
+280	18819	8085587015003286	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	63945093fe14be09
+359	18845	8085587015574903	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	6d02a1c23ca84254
+171	18851	8085587014096011	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	55bfbbf18388f393
+18852	20208	8085587032435620	C:/Users/brens/OneDrive/Documentos/GitHub/BioCore_TriageProtocol_Game/BioCoreGame/Library/Bee/Android/Prj/Mono2x/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/4j386130/obj/armeabi-v7a/libgame.so	9c6c72f17d352033

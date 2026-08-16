@@ -1,0 +1,3 @@
+C:\Users\brens\OneDrive\Documentos\GitHub\BioCore_TriageProtocol_Game\BioCoreGame\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\brens\OneDrive\Documentos\GitHub\BioCore_TriageProtocol_Game\BioCoreGame\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\src\main\cpp\FramePacing\CMakeLists.txt
+C:\Users\brens\OneDrive\Documentos\GitHub\BioCore_TriageProtocol_Game\BioCoreGame\Library\Bee\Android\Prj\Mono2x\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
